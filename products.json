@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/12/2026 02:23",
+  "atualizado_em": "01/12/2026 21:50",
   "produtos": [
     {
       "nome": "Panela de Pressão 4,5 Litros ASJ Preta Craqueada",
@@ -63,7 +63,7 @@
       "preco": 59.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/907AS9KCyZ",
+      "link": "https://s.shopee.com.br/80EgLa2YLc",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mth4auq44veo8b",
       "exemplo": false,
       "auto": true,
@@ -77,7 +77,7 @@
       "preco": 64.8,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/9Kk0qlIwIX",
+      "link": "https://s.shopee.com.br/70M99k6MNK",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mth341vplkhva2",
       "exemplo": false,
       "auto": true,
@@ -91,7 +91,7 @@
       "preco": 65.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/50b3U2826i",
+      "link": "https://s.shopee.com.br/AUw1KAt2HD",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mtyjz2s5fj7l2f",
       "exemplo": false,
       "auto": true,
@@ -105,7 +105,7 @@
       "preco": 67.7,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/gS2Wppvse",
+      "link": "https://s.shopee.com.br/6An2AD9X3x",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-muv4jw2jgwle86",
       "exemplo": false,
       "auto": true,
@@ -119,12 +119,12 @@
       "preco": 179.07,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/8KrTevMkKV",
+      "link": "https://s.shopee.com.br/9zzkjFuwI4",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mts7trmwrvgj5d",
       "exemplo": false,
       "auto": true,
       "busca": "sanduicheira elétrica",
-      "desconto": 46
+      "desconto": 52
     },
     {
       "nome": "Chaleira Misturadora De Café Automática Agitadora Elétrica Giratória Para Chá Leite e Café",
@@ -155,6 +155,20 @@
       "desconto": 65
     },
     {
+      "nome": "Cafeteira Expresso Portátil Elétrica – Compatível com Cápsulas e Café",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 144.9,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/6q2fQtKui7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mqt73ew3b7yb42",
+      "exemplo": false,
+      "auto": true,
+      "busca": "cafeteira elétrica",
+      "desconto": 64
+    },
+    {
       "nome": "Chaleira Elétrica Inox 1,8L 1000W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -181,90 +195,6 @@
       "auto": true,
       "busca": "cafeteira elétrica",
       "desconto": 57
-    },
-    {
-      "nome": "Chaleira Jarra Elétrica 2L 1000W e 1500W Desligamento Automático",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 36.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/8VAuYGV6tn",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824il-mpnyw08aap718c",
-      "exemplo": false,
-      "auto": true,
-      "busca": "chaleira elétrica",
-      "desconto": 75
-    },
-    {
-      "nome": "Chaleira Elétrica Inox 1.8 Litros Desligamento Automático Aquecimento Rápido",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 39.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/30pwrrH1TH",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261k-mltp4id6gky01b",
-      "exemplo": false,
-      "auto": true,
-      "busca": "chaleira elétrica",
-      "desconto": 67
-    },
-    {
-      "nome": "Chaleira Elétrica Jarra Água Quente e Fria Bule Café Chá Cozinha Design Moderno",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 39.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/40iU3hDDRZ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-ms49lbclpjif54",
-      "exemplo": false,
-      "auto": true,
-      "busca": "chaleira elétrica",
-      "desconto": 60
-    },
-    {
-      "nome": "Chaleira Elétrica Inox Jarra Com Desligamento Automático",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 39.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/2BGr0ctDkT",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a0-mtwk6s7mlpu087",
-      "exemplo": false,
-      "auto": true,
-      "busca": "chaleira elétrica",
-      "desconto": 60
-    },
-    {
-      "nome": "Chaleira Elétrica Inox 2 Litros Jarra Térmica Desligamento Automático Ferve Água Rápido Café Chá",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 46.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/907B9BTCsw",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjtxpuufy1oi8d",
-      "exemplo": false,
-      "auto": true,
-      "busca": "chaleira elétrica",
-      "desconto": 57
-    },
-    {
-      "nome": "CHALEIRA ELÉTRICA INOX 1,82L JARRA DESLIGAMENTO AUTOMÁTICO 110V OU 220V",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 39.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/8pnkwsTqDt",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mr11d35n435y6f",
-      "exemplo": false,
-      "auto": true,
-      "busca": "chaleira elétrica",
-      "desconto": 56
     },
     {
       "nome": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1 -M2",
@@ -351,24 +281,10 @@
       "desconto": 73
     },
     {
-      "nome": "Misturador Elétrico Recarregável USB 3 Velocidades Espumador de Leite Batedor de Ovos Mini Mixer Portátil",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 17.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/9zzhCjzBLh",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258j-mr0ead6ee3np9c",
-      "exemplo": false,
-      "auto": true,
-      "busca": "mixer elétrico",
-      "desconto": 78
-    },
-    {
       "nome": "Ferro de Passar Roupa a Seco BLACK+DECKER VFA1110TM2 Preto 110V",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
-      "preco": 119.0,
+      "preco": 106.2,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/2VtgGy9nfX",
@@ -376,7 +292,7 @@
       "exemplo": false,
       "auto": true,
       "busca": "ferro de passar roupa",
-      "desconto": 79
+      "desconto": 81
     },
     {
       "nome": "Ferro De Passar Roupa A Vapor Azul/Branco",
@@ -410,7 +326,7 @@
       "nome": "Mini Máquina Portátil Ferro De Passar Roupa Vapor P/ Viagem",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
-      "preco": 29.95,
+      "preco": 29.99,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/20xPg3BhgO",
@@ -435,18 +351,18 @@
       "desconto": 61
     },
     {
-      "nome": "Mini Ferro De Passar Roupas A Vapor - Elétrico ,Portátil ,Pequeno.",
+      "nome": "Vaporizador de Roupas Portátil a Vapor Elétrico Desamassador 110V",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
-      "preco": 27.99,
+      "preco": 61.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/1LhispEF2K",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqku5tqa2ty740",
+      "link": "https://s.shopee.com.br/1W1958DbhN",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b8-mvp6ei1o0wec96",
       "exemplo": false,
       "auto": true,
       "busca": "ferro de passar roupa",
-      "desconto": 60
+      "desconto": 59
     },
     {
       "nome": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler marisa APENAS 110V",
@@ -491,6 +407,20 @@
       "desconto": 70
     },
     {
+      "nome": "Difusor de Cachos Ar Universal para Secador de Cabelo",
+      "loja": "Shopee",
+      "cat": "Beleza",
+      "preco": 19.0,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/5qABle9vv3",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m94h5if2845ed2",
+      "exemplo": false,
+      "auto": true,
+      "busca": "secador de cabelo",
+      "desconto": 67
+    },
+    {
       "nome": "Escova 5 em 1 Secador, Pente, Modelador, Aumenta volume Profissional 110V E 220V",
       "loja": "Shopee",
       "cat": "Beleza",
@@ -503,20 +433,6 @@
       "auto": true,
       "busca": "secador de cabelo",
       "desconto": 65
-    },
-    {
-      "nome": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler 110V",
-      "loja": "Shopee",
-      "cat": "Beleza",
-      "preco": 37.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/9fMqo94Rln",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-msoift1f8zcxfa",
-      "exemplo": false,
-      "auto": true,
-      "busca": "secador de cabelo",
-      "desconto": 62
     },
     {
       "nome": "Secador de cabelo profissional 3200W - potente e rápido, anti-frizz, cabelos saudáveis",
@@ -539,8 +455,8 @@
       "preco": 23.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/1qdzv21XD0",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262a-mjeyzg7g2e4na3",
+      "link": "https://s.shopee.com.br/8KrTeycn19",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b6-msrflnne6qys46",
       "exemplo": false,
       "auto": true,
       "busca": "mini processador de alimentos",
@@ -603,20 +519,6 @@
       "desconto": 65
     },
     {
-      "nome": "Vestido Infantil Menina Vermelho Pompom MODELO LUXO FESTAS NATAL",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 34.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/9079EQy84h",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqgrksjkbym8bb",
-      "exemplo": false,
-      "auto": true,
-      "busca": "vestido de natal",
-      "desconto": 68
-    },
-    {
       "nome": "Vestido Infantil Menina Vermelho Natal Listrado Barrado Luxo Para Festas Disponível Em 2 Cores",
       "loja": "Shopee",
       "cat": "Tendência",
@@ -631,10 +533,24 @@
       "desconto": 68
     },
     {
+      "nome": "Vestido Infantil Menina Vermelho Pompom MODELO LUXO FESTAS NATAL",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 34.9,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/9079EQy84h",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqgrksjkbym8bb",
+      "exemplo": false,
+      "auto": true,
+      "busca": "vestido de natal",
+      "desconto": 67
+    },
+    {
       "nome": "Vestido Poá com Amarração Feminino no Canelado Verão e Natal",
       "loja": "Shopee",
       "cat": "Tendência",
-      "preco": 29.99,
+      "preco": 28.99,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/5qA9N0NPIX",
@@ -642,7 +558,7 @@
       "exemplo": false,
       "auto": true,
       "busca": "vestido de natal",
-      "desconto": 66
+      "desconto": 67
     },
     {
       "nome": "Vestido Infantil Menina Princesa Vermelho Natal Listrado Barrado Varias Cores para Festas De Natal",
@@ -656,7 +572,7 @@
       "exemplo": false,
       "auto": true,
       "busca": "vestido de natal",
-      "desconto": 65
+      "desconto": 63
     },
     {
       "nome": "Vestido Longo Feminino Multiformas para Festa, Casamento e Formatura",
@@ -673,14 +589,14 @@
       "desconto": 62
     },
     {
-      "nome": "Vestido Vermelho Longo Feminino Frente Unica Costa Nua de Festa Natal Ano Novo Casamento Madrinha Formatura Plus Size",
+      "nome": "Vestido Infantil Menina 2 ao 8 anos Algodão Premium Festa Natal Cores Toque Macio Suave Princesa .",
       "loja": "Shopee",
       "cat": "Tendência",
-      "preco": 29.98,
+      "preco": 24.78,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/9zzgQHKikj",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mt1m004s9m2u20",
+      "link": "https://s.shopee.com.br/AUvx1BsQ26",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mncvq5re8kjl2d",
       "exemplo": false,
       "auto": true,
       "busca": "vestido de natal",
@@ -813,20 +729,6 @@
       "desconto": 67
     },
     {
-      "nome": "Vestido Longo Feminino Midi Frente Unica Costa Nua de Festa Casamento Madrinha Formatura Branco Plus Size",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 29.89,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/7AfV34VVV0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpa71g3cy4nad0",
-      "exemplo": false,
-      "auto": true,
-      "busca": "vestido longo festa",
-      "desconto": 63
-    },
-    {
       "nome": "Vestido para casamento convidada civil Feminino Longo Elegante de Festa Formatura Madrinha plus size",
       "loja": "Shopee",
       "cat": "Tendência",
@@ -841,14 +743,28 @@
       "desconto": 63
     },
     {
-      "nome": "Vestido Longo Feminino Costa Nua Midi Inverno Elegante de Festa Plus Size Praia",
+      "nome": "Vestido Longo Frente Unica Feminino Costa Nua de Festa Casamento Madrinha Formatura Plus Size",
       "loja": "Shopee",
       "cat": "Tendência",
-      "preco": 29.9,
+      "preco": 29.89,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/6VPoFqY2qw",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mp70jdh2wqh14e",
+      "link": "https://s.shopee.com.br/8KrSRDR48d",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2xqfvei51cc0",
+      "exemplo": false,
+      "auto": true,
+      "busca": "vestido longo festa",
+      "desconto": 63
+    },
+    {
+      "nome": "Vestido Longo Costa Nua Gola Alta Frente Única Formatura Festa Madrinha Civil Noivado Plus Size",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 29.56,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/2LaFIBnuJW",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259k-msms5p8d6wp6e1",
       "exemplo": false,
       "auto": true,
       "busca": "vestido longo festa",
@@ -917,7 +833,7 @@
       "preco": 45.9,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/9pgJEyfHor",
+      "link": "https://s.shopee.com.br/5VXLN4AWz0",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mls3pv8cv4ee0e",
       "exemplo": false,
       "auto": true,
@@ -945,7 +861,7 @@
       "preco": 59.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/80Ec2bnvAH",
+      "link": "https://s.shopee.com.br/7AfZM8Q7IV",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mq8zutjxt6o279",
       "exemplo": false,
       "auto": true,
@@ -959,7 +875,7 @@
       "preco": 49.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/AKcWotf2Qh",
+      "link": "https://s.shopee.com.br/6q2ixWRNyP",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mis7kiccne9u1a",
       "exemplo": false,
       "auto": true,
@@ -973,7 +889,7 @@
       "preco": 85.5,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/AAJ6cafflc",
+      "link": "https://s.shopee.com.br/7fbpx3ODHW",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mtd9a5oe8fsyc1",
       "exemplo": false,
       "auto": true,
@@ -987,7 +903,7 @@
       "preco": 64.89,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/9pgGDygwRW",
+      "link": "https://s.shopee.com.br/7KyzYRPTxQ",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mo2p3p2hvxfma3",
       "exemplo": false,
       "auto": true,
@@ -1001,7 +917,7 @@
       "preco": 60.0,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/1CKVuINOT",
+      "link": "https://s.shopee.com.br/4LLNyvau2h",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mrs6696z1ipy5d",
       "exemplo": false,
       "auto": true,
@@ -1015,12 +931,26 @@
       "preco": 49.4,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/LpAuWH6iZ",
+      "link": "https://s.shopee.com.br/3LSqn5ei4X",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk4v1ymbylfl6e",
       "exemplo": false,
       "auto": true,
       "busca": "macacão feminino festa",
       "desconto": 48
+    },
+    {
+      "nome": "Biquíni Feminino Fio Duplo Bojo Removível Asa Delta",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 32.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/7AfV2aYl1B",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g4-mgmhdrwe2ih91c",
+      "exemplo": false,
+      "auto": true,
+      "busca": "conjunto feminino réveillon",
+      "desconto": 63
     },
     {
       "nome": "Conjunto Maiô Body e Saia Longa Praia Feminino Luxo Verão Decote V Saia Fenda ano novo réveillon natal BLACK FRIDAY",
@@ -1035,6 +965,20 @@
       "auto": true,
       "busca": "conjunto feminino réveillon",
       "desconto": 52
+    },
+    {
+      "nome": "Conjunto Feminino Cropped Botões Dourados + Short Saia com Cinto Look Elegante Festa Réveillon Casual Chic Tendência",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 64.67,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/5LDrYNTyP8",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mvgdwzsisw77ef",
+      "exemplo": false,
+      "auto": true,
+      "busca": "conjunto feminino réveillon",
+      "desconto": 51
     },
     {
       "nome": "Conjunto Maiô Feminino com Saída de Praia Elegante Moda Praia Verão Luxo ano novo réveillon natal BLACK FRIDAY",
@@ -1077,34 +1021,6 @@
       "auto": true,
       "busca": "conjunto feminino réveillon",
       "desconto": 38
-    },
-    {
-      "nome": "conjunto Feminino branco short saia longa + Cropped de paetê estilo réveillon praia lual",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 70.0,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/4B1tT4kB6s",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i9-mehtucxpp62v4e",
-      "exemplo": false,
-      "auto": true,
-      "busca": "conjunto feminino réveillon",
-      "desconto": 36
-    },
-    {
-      "nome": "Conjunto feminino curto branco com blusa peplú sem mangas e shorts Moda Reveillon 2026 Luxo",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 58.5,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/7AfVjkMzgL",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mul0m6nh105d3e",
-      "exemplo": false,
-      "auto": true,
-      "busca": "conjunto feminino réveillon",
-      "desconto": 35
     },
     {
       "nome": "Bloco De Construção De Natal Série Papai Noel Rena Quebra-Cabeça Montagem Tijolos Decoração De Mesa Brinquedos Infantis ",
@@ -1233,18 +1149,18 @@
       "desconto": 70
     },
     {
-      "nome": "Árvore de Natal Premium Super Cheia Grande Luxo Decoração de Natal",
+      "nome": "Kit 60/100 Bolas de Natal + Estrela Mista Lisas Glitter Decoração Enfeite Árvore de Natal LuvinCo",
       "loja": "Shopee",
       "cat": "Tendência",
-      "preco": 129.99,
+      "preco": 49.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/1qdyhHxnH5",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfyeoex5dudh03",
+      "link": "https://s.shopee.com.br/9AQZQlVsOY",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-muwn1kq7sqgy35",
       "exemplo": false,
       "auto": true,
       "busca": "árvore de natal",
-      "desconto": 63
+      "desconto": 69
     },
     {
       "nome": "Cordão 500/300 Led interno 9 fixo 1 strobo - 50/30 metros fio verde pisca pisca decoração natal Conector m/f",
@@ -1275,20 +1191,6 @@
       "desconto": 63
     },
     {
-      "nome": "LED Cortina luz led pisca pisca de natal ao Luzes Pisca Cascata Decoração Branco Quente Janela",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 25.0,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/1gKYUzTZPg",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mudnxmogs077a2",
-      "exemplo": false,
-      "auto": true,
-      "busca": "pisca pisca led natal",
-      "desconto": 62
-    },
-    {
       "nome": "10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v Conexão Macho Branco Frio Quente Pisca Pisca Enfeites de Natal",
       "loja": "Shopee",
       "cat": "Tendência",
@@ -1301,6 +1203,20 @@
       "auto": true,
       "busca": "pisca pisca led natal",
       "desconto": 60
+    },
+    {
+      "nome": "LED Cortina luz led pisca pisca de natal ao Luzes Pisca Cascata Decoração Branco Quente Janela",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 25.9,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/1gKYUzTZPg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mudnxmogs077a2",
+      "exemplo": false,
+      "auto": true,
+      "busca": "pisca pisca led natal",
+      "desconto": 59
     },
     {
       "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110v / 220v ANJIN",
@@ -1317,14 +1233,14 @@
       "desconto": 57
     },
     {
-      "nome": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
+      "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110V/220V",
       "loja": "Shopee",
       "cat": "Tendência",
-      "preco": 42.99,
+      "preco": 12.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/114rhlW6lM",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
+      "link": "https://s.shopee.com.br/AAJ6cbxDA3",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hb-med9x9s6lqmd60",
       "exemplo": false,
       "auto": true,
       "busca": "pisca pisca led natal",
@@ -1345,24 +1261,10 @@
       "desconto": 81
     },
     {
-      "nome": "Enfeite de Porta Guirlanda Árvore de Natal ou Redonda Verde e Nevada Decoração Natalina",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 22.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/9AQZeRAqs6",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a0-mvxxvlhg1dsa67",
-      "exemplo": false,
-      "auto": true,
-      "busca": "guirlanda de natal",
-      "desconto": 69
-    },
-    {
       "nome": "Kit 30 Pçs Flores Natalinas Artificiais com Glitter 14cm, Enfeites Decorativos para Árvore Guirlanda e Arranjos de Natal",
       "loja": "Shopee",
       "cat": "Tendência",
-      "preco": 37.99,
+      "preco": 35.99,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/6VPoTXL0Hq",
@@ -1370,7 +1272,7 @@
       "exemplo": false,
       "auto": true,
       "busca": "guirlanda de natal",
-      "desconto": 68
+      "desconto": 70
     },
     {
       "nome": "Kit 10 Flores de Natal com Haste de 14 cm para Árvore, Guirlanda e Arranjos",
@@ -1395,6 +1297,20 @@
       "visto": "01/12",
       "link": "https://s.shopee.com.br/9KjzqkADX3",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mv67ix8qz30g3e",
+      "exemplo": false,
+      "auto": true,
+      "busca": "guirlanda de natal",
+      "desconto": 62
+    },
+    {
+      "nome": "Enfeite de Porta Guirlanda Árvore de Natal ou Redonda Verde e Nevada Decoração Natalina",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 22.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/9AQZeRAqs6",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mw7fhaojf6yr86",
       "exemplo": false,
       "auto": true,
       "busca": "guirlanda de natal",
@@ -1457,20 +1373,6 @@
       "desconto": 67
     },
     {
-      "nome": "ROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Clutch, Couro PU Vegan Trançada Festa Balada Casamento Alça Ajustáve",
-      "loja": "Shopee",
-      "cat": "Tendência",
-      "preco": 69.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/2VtgbxuEAg",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-msxmjt5vnif9f3",
-      "exemplo": false,
-      "auto": true,
-      "busca": "bolsa festa feminina",
-      "desconto": 67
-    },
-    {
       "nome": "Bolsa Clutch Feminina 2 em 1 com Corrente Removível parasamento Festa e Jantar Y1108",
       "loja": "Shopee",
       "cat": "Tendência",
@@ -1479,6 +1381,20 @@
       "visto": "01/12",
       "link": "https://s.shopee.com.br/9Kk0kWUDJB",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mifn116u5lvq2d",
+      "exemplo": false,
+      "auto": true,
+      "busca": "bolsa festa feminina",
+      "desconto": 67
+    },
+    {
+      "nome": "ROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Clutch, Couro PU Vegan Trançada Festa Balada Casamento Alça Ajustáve",
+      "loja": "Shopee",
+      "cat": "Tendência",
+      "preco": 69.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/2VtgbxuEAg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-msxmjt5vnif9f3",
       "exemplo": false,
       "auto": true,
       "busca": "bolsa festa feminina",
@@ -1628,10 +1544,10 @@
       "nome": "Kit 16 Organizadores Modulares para Geladeira Gavetas em Cristal, Multiuso e Empilháveis -R3",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
-      "preco": 59.49,
+      "preco": 59.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/6Amx1QPfGM",
+      "link": "https://s.shopee.com.br/1COp0qFva",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mr5npt1v3yfbd6",
       "exemplo": false,
       "auto": true,
@@ -1695,20 +1611,6 @@
       "desconto": 61
     },
     {
-      "nome": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 39.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/5qA8gTJU6W",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
-      "exemplo": false,
-      "auto": true,
-      "busca": "kit potes herméticos",
-      "desconto": 60
-    },
-    {
       "nome": "Kit 10 Marmitas com Travas 900ml BPAFREE Pote Plástico Freezer Microondas Fitness Refeição Alimento",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -1721,6 +1623,20 @@
       "auto": true,
       "busca": "kit potes herméticos",
       "desconto": 56
+    },
+    {
+      "nome": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 44.51,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/5qA8gTJU6W",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
+      "exemplo": false,
+      "auto": true,
+      "busca": "kit potes herméticos",
+      "desconto": 55
     },
     {
       "nome": "Kit Potes Herméticos Organizador de Geladeira Legumes Frutas Com Cesto Removível",
@@ -1849,20 +1765,6 @@
       "desconto": 60
     },
     {
-      "nome": "Jogo De Toalhas 4 Peças - Banho e Rosto Algodão Antipiling Yuna Karsten - BF Casa",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 115.67,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/2LaG4oWiSd",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lq-mqxxfib8s6iuea",
-      "exemplo": false,
-      "auto": true,
-      "busca": "jogo de toalhas",
-      "desconto": 54
-    },
-    {
       "nome": "Jogo Toalha de Banho Grande 4 Peça 100% Algodão alta absorção 2 Banho + 2 Rosto Escolha sua cor",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -1905,6 +1807,20 @@
       "desconto": 45
     },
     {
+      "nome": "Jogo De Toalhas 4 Peças - Banho e Rosto Algodão Antipiling Yuna Karsten - BF Casa",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 135.79,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/2LaG4oWiSd",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lq-mqxxfib8s6iuea",
+      "exemplo": false,
+      "auto": true,
+      "busca": "jogo de toalhas",
+      "desconto": 44
+    },
+    {
       "nome": "Jogo de Toalhas de Banho Yuna 100% Algodão 3 Peças Karsten",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -1919,6 +1835,20 @@
       "desconto": 44
     },
     {
+      "nome": "Lixeira Suspensa 9 Litros Com Tampa E Suporte Alto De Adesivos E Alça De Pentura Para Cozinha",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 28.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/5AuUyXIVjr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-lm7tu24132nf21",
+      "exemplo": false,
+      "auto": true,
+      "busca": "lixeira cozinha",
+      "desconto": 66
+    },
+    {
       "nome": "Lixeira Cesto de Lixo 09 Litros Automática Suspensa Rose Preta Banheiro Cozinha Escritório Quarto",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -1931,20 +1861,6 @@
       "auto": true,
       "busca": "lixeira cozinha",
       "desconto": 62
-    },
-    {
-      "nome": "Lixeira com Pedal 14 Litros preta Plástica com Tampa para Cozinha Banheiro Escritório 34x31x25 cm",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 19.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/8VAtQ9a7T7",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtec7rhe6uwy4e",
-      "exemplo": false,
-      "auto": true,
-      "busca": "lixeira cozinha",
-      "desconto": 60
     },
     {
       "nome": "Lixeira com Sensor Automático 16L Recarregável Abertura Inteligente para Cozinha Banheiro Quarto Escritório",
@@ -1975,6 +1891,20 @@
       "desconto": 59
     },
     {
+      "nome": "Lixeira com Pedal 14 Litros preta Plástica com Tampa para Cozinha Banheiro Escritório 34x31x25 cm",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 21.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/3LSqnAPUSa",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtec7rhe6uwy4e",
+      "exemplo": false,
+      "auto": true,
+      "busca": "lixeira cozinha",
+      "desconto": 56
+    },
+    {
       "nome": "Kit Saco de Lixo Perfumado Lavanda 10L Anti Odor Banheiro Pia Cozinha Lixeira 40 Sacos por Rolo",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -1989,130 +1919,18 @@
       "desconto": 55
     },
     {
-      "nome": "Lixeira Cesto Tampa Clink Banheiro Cozinha 9 Litros Escritorio",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 44.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/9AQaDNXa7J",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mn4o4ev6vm6895",
-      "exemplo": false,
-      "auto": true,
-      "busca": "lixeira cozinha",
-      "desconto": 55
-    },
-    {
-      "nome": "Cesto Organizador de Roupa Suja Infantil Dinossauro 60L Grande Capacidade para Brinquedos Lavanderia Banheiro",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 24.66,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/70M64dfWEK",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtltyogd28e9ee",
-      "exemplo": false,
-      "auto": true,
-      "busca": "cesto de roupa",
-      "desconto": 80
-    },
-    {
-      "nome": "Barreira de Agua Retenção em Silicone Vedação Area Molhada Banheiro Box Lavanderia dupla face",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 20.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/qlSjJ2zjr",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mr8s5vqhrcate8",
-      "exemplo": false,
-      "auto": true,
-      "busca": "cesto de roupa",
-      "desconto": 77
-    },
-    {
-      "nome": "1 Rosa/Preto/Azul Cesto De Roupa Caixa Dobrável Para Armazenagem E Organização De Vestuário Brinquedos",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 13.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/4fyBILoOxi",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mt4n85gao35x12",
-      "exemplo": false,
-      "auto": true,
-      "busca": "cesto de roupa",
-      "desconto": 68
-    },
-    {
-      "nome": "Kit 2 Prateleiras Suporte Com Alto Adesivos Para Parede Banheiro Cozinha lavanderia Shampoo",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 19.98,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/1CLjm6AQc",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4et0gt4mdklca",
-      "exemplo": false,
-      "auto": true,
-      "busca": "cesto de roupa",
-      "desconto": 67
-    },
-    {
-      "nome": "Cesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multiuso",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 64.9,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/4Vel62p2Ib",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76wmmm35ufg19",
-      "exemplo": false,
-      "auto": true,
-      "busca": "cesto de roupa",
-      "desconto": 66
-    },
-    {
-      "nome": "Sacos Lavar Sapato Saco De Viagem Armazenamento Malha Lavanderia Anti Deformação Saco de Lavagem Sapato",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 17.44,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/LpC8O4tke",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc29ytujg7fr19",
-      "exemplo": false,
-      "auto": true,
-      "busca": "cesto de roupa",
-      "desconto": 65
-    },
-    {
-      "nome": "Refil Mop Giratório 16cm Encaixe Universal 360 Graus Rotação Microfibra Alta Absorção Limpeza",
+      "nome": "Refil para Mop Giratório 360° 16 cm Esfregão de Microfibra Lavável Branco 1, 2 ou 4 Unidades",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
       "preco": 11.99,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/6Amy502ebs",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mnyicmyayigw6a",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw775leo0jr4e3",
       "exemplo": false,
       "auto": true,
       "busca": "mop giratório",
       "desconto": 87
-    },
-    {
-      "nome": "Esfregão Giratório 360° Lava e Seca com Torção, Microfibra Multiuso + Refil p/ Piso e Cozinha",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 28.49,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/9079SCrrrD",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98r-lmq704at8liu10",
-      "exemplo": false,
-      "auto": true,
-      "busca": "mop giratório",
-      "desconto": 81
     },
     {
       "nome": "Mop Esfregão Giratório 8 OU 13 Litros Plástico 360° com Refil Balde e Cesto",
@@ -2146,7 +1964,7 @@
       "nome": "RODO LIMPA VIDRO 2 EM 1 ARTICULADO LIMPADOR DE JANELA MOP GIRATÓRIO RODINHO PARA LIMPEZA DE BOX ESPELHO ESFREGÃO SACADA",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
-      "preco": 19.99,
+      "preco": 21.99,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/5LDr5T5pIf",
@@ -2154,7 +1972,21 @@
       "exemplo": false,
       "auto": true,
       "busca": "mop giratório",
-      "desconto": 73
+      "desconto": 71
+    },
+    {
+      "nome": "Mop Giratório Plástico 360° com Refil Incluso ou Com 2 Refis Balde 8 Litros e Cesto Cabo",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 37.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/7pvC43wJE6",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mnwyu7hf9hj54c",
+      "exemplo": false,
+      "auto": true,
+      "busca": "mop giratório",
+      "desconto": 60
     },
     {
       "nome": "Porta Temperos Profissional Giratório 12 6 Potes Vidro OFERTA Tampa Dosadora Organizador Condimentos",
@@ -2437,18 +2269,18 @@
       "desconto": 76
     },
     {
-      "nome": "Caixa De Som Bluetooth Amplificada Potente LED RGB USB SD Radio Fm Mp3 Celular Note Tablet Conexão TWS",
+      "nome": "Caixa de Som K12 Bluetooth Portátil com 1 ou 2 Microfones Mini Alto-Falante Karaokê",
       "loja": "Shopee",
       "cat": "Eletrônicos",
-      "preco": 26.99,
+      "preco": 29.99,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/7KywTHQArZ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratx-ma1h9d9oo1ape0",
+      "link": "https://s.shopee.com.br/114svdoHhy",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu0-mikpskoj21og40",
       "exemplo": false,
       "auto": true,
       "busca": "caixa de som bluetooth",
-      "desconto": 68
+      "desconto": 70
     },
     {
       "nome": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6 Speaker Portátil Som Potente Casa Caixa Som P2 FM",
@@ -2636,7 +2468,7 @@
       "nome": "Carregador Portátil 10000mAh com 4 Cabos de Carga Rápida – Power Bank com LED Digital",
       "loja": "Shopee",
       "cat": "Eletrônicos",
-      "preco": 38.89,
+      "preco": 41.89,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/6q2fsN1LOL",
@@ -2644,7 +2476,7 @@
       "exemplo": false,
       "auto": true,
       "busca": "carregador portátil power bank",
-      "desconto": 61
+      "desconto": 58
     },
     {
       "nome": "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh",
@@ -2787,6 +2619,20 @@
       "desconto": 75
     },
     {
+      "nome": "Kit Com 3 Esponjas Para Maquiagem Roxa Chanfrada Blender E Gota 365-053-123",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 10.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/AKcb86W0l0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2b8iy3ty1ypf9",
+      "exemplo": false,
+      "auto": true,
+      "busca": "liquidificador",
+      "desconto": 69
+    },
+    {
       "nome": "Escova de Limpeza Multifuncional Flexível Para Garrafas Mamadeiras Liquidificador De Silicone",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -2813,20 +2659,6 @@
       "auto": true,
       "busca": "liquidificador",
       "desconto": 58
-    },
-    {
-      "nome": "Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável Usb Cozinha",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 62.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/3LSnGk4tqa",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-msgkvfvn2sju02",
-      "exemplo": false,
-      "auto": true,
-      "busca": "liquidificador",
-      "desconto": 55
     },
     {
       "nome": "Kit Armário Cozinha Organizador Compacto Demóbile Malta 4 Portas 1 Gaveta Moderno Cinza / Amendola",
@@ -3123,20 +2955,6 @@
       "desconto": 73
     },
     {
-      "nome": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade com alça canudo",
-      "loja": "Shopee",
-      "cat": "Casa e cozinha",
-      "preco": 33.33,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/8AY31eU1WT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
-      "exemplo": false,
-      "auto": true,
-      "busca": "garrafa térmica",
-      "desconto": 67
-    },
-    {
       "nome": "Garrafa Modus Térmica 1000ml Aço Inoxidável Com Alça Paracord Garrafa Térmica Café",
       "loja": "Shopee",
       "cat": "Casa e cozinha",
@@ -3149,6 +2967,20 @@
       "auto": true,
       "busca": "garrafa térmica",
       "desconto": 67
+    },
+    {
+      "nome": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade com alça canudo",
+      "loja": "Shopee",
+      "cat": "Casa e cozinha",
+      "preco": 33.99,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/8AY31eU1WT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
+      "exemplo": false,
+      "auto": true,
+      "busca": "garrafa térmica",
+      "desconto": 66
     },
     {
       "nome": "Diversos modelos de bolsas térmicas, lancheiras, porta-garrafas, portáteis, ideais para o trabalho e para a academia.",
@@ -3235,18 +3067,18 @@
       "desconto": 59
     },
     {
-      "nome": "Tênis Feminino Streetwear Masculino Casual Academia Caminhada Dia a Dia Confortável 34-43 Promoção",
+      "nome": "Tenis Street Life Masculino Feminino Queridino Casual 2026",
       "loja": "Shopee",
       "cat": "Moda e acessórios",
-      "preco": 59.9,
+      "preco": 134.06,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/9V3Qc6bntD",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mt6my45qxb0ne7",
+      "link": "https://s.shopee.com.br/8pnjoseLF1",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mozs1uwb0nwjfd",
       "exemplo": false,
       "auto": true,
       "busca": "tênis masculino",
-      "desconto": 54
+      "desconto": 55
     },
     {
       "nome": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
@@ -3333,20 +3165,6 @@
       "desconto": 70
     },
     {
-      "nome": "Camisa de Compressão Poliamida LISA Masculina Camiseta BASICA Rash Guard Jiujitsu Academia Treino",
-      "loja": "Shopee",
-      "cat": "Moda e acessórios",
-      "preco": 27.99,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/4B1vOEQseT",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ir-mpx01diao1lb06",
-      "exemplo": false,
-      "auto": true,
-      "busca": "camiseta masculina",
-      "desconto": 77
-    },
-    {
       "nome": "Camisa Polo Poliamida Premium Camiseta Masculina com Gola e Botao Tecido Gelado Elastico Sem Costura",
       "loja": "Shopee",
       "cat": "Moda e acessórios",
@@ -3368,7 +3186,7 @@
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/5LDreSnCnw",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-mslhqjs9rqip42",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mslhnyfht91jde",
       "exemplo": false,
       "auto": true,
       "busca": "camiseta masculina",
@@ -3415,6 +3233,20 @@
       "auto": true,
       "busca": "camiseta masculina",
       "desconto": 62
+    },
+    {
+      "nome": "Camiseta Feminina Lisa 100% Algodão Premium Conforto Streetwear Fashion Urbano Casual Moda Diário Crt Unissex",
+      "loja": "Shopee",
+      "cat": "Moda e acessórios",
+      "preco": 23.39,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/1Lhk11bfOe",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mlxvxbp0xssk8f",
+      "exemplo": false,
+      "auto": true,
+      "busca": "camiseta masculina",
+      "desconto": 61
     },
     {
       "nome": "ROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Trançada Couro PU Vegan, Clutch Noite Balada Casamento Alça Ajustáve",
@@ -3493,7 +3325,7 @@
       "preco": 14.9,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/907A1DQBI8",
+      "link": "https://s.shopee.com.br/AKcb8AHbpU",
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258i-mq5tjcs6rua5b4",
       "exemplo": false,
       "auto": true,
@@ -3515,32 +3347,32 @@
       "desconto": 48
     },
     {
-      "nome": "Kit Skin care Rosa Mosqueta Limpeza de Pele Completo",
-      "loja": "Shopee",
-      "cat": "Beleza",
-      "preco": 42.89,
-      "antes": null,
-      "visto": "01/12",
-      "link": "https://s.shopee.com.br/80EcpNTzK2",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me4kcdjgfeo140",
-      "exemplo": false,
-      "auto": true,
-      "busca": "kit skincare",
-      "desconto": 46
-    },
-    {
       "nome": "Kit Máscaras Colágeno Trata Olheiras Adesivo Antirrugas Gel Pads Skin Care Tratamento Olhos",
       "loja": "Shopee",
       "cat": "Beleza",
       "preco": 21.98,
       "antes": null,
       "visto": "01/12",
-      "link": "https://s.shopee.com.br/AAJ7PMLjvX",
+      "link": "https://s.shopee.com.br/8fUN96NxDK",
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdru0cw579j9d",
       "exemplo": false,
       "auto": true,
       "busca": "kit skincare",
       "desconto": 46
+    },
+    {
+      "nome": "Kit Gota de Colágeno Pele de Porcelana Kokeshi Hidratação e Firmeza",
+      "loja": "Shopee",
+      "cat": "Beleza",
+      "preco": 46.11,
+      "antes": null,
+      "visto": "01/12",
+      "link": "https://s.shopee.com.br/7pvCd4Ucen",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mq7yn0qc2vib9e",
+      "exemplo": false,
+      "auto": true,
+      "busca": "kit skincare",
+      "desconto": 41
     },
     {
       "nome": "Attracione Men (Perfume Masculino com Feromônios Ativados)",
@@ -3560,7 +3392,7 @@
       "nome": "ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml",
       "loja": "Shopee",
       "cat": "Beleza",
-      "preco": 11.98,
+      "preco": 12.69,
       "antes": null,
       "visto": "01/12",
       "link": "https://s.shopee.com.br/3VmDT7B2JT",
@@ -3568,7 +3400,7 @@
       "exemplo": false,
       "auto": true,
       "busca": "perfume",
-      "desconto": 76
+      "desconto": 75
     },
     {
       "nome": "ESSÊNCIAS 20ML + UMIDIFICADOR | AROMAS PARA CASA | PERFUME AMBIENTE",
