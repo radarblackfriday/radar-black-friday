@@ -1,5 +1,5 @@
 {
- "atualizado": "04/12/2026 01:49",
+ "atualizado": "04/12/2026 12:24",
  "produtos": [
   {
    "nome": "Vestido Infantil Menina Vermelho Pompom MODELO LUXO FESTAS NATAL",
@@ -202,6 +202,16 @@
    "busca": "vestido réveillon branco"
   },
   {
+   "nome": "Vestido Longo Feminino Alcinha Frente Única Costas Nuas Elegante Festa Verão",
+   "preco": 35.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-82622-ml0z25socwlf49",
+   "link": "https://s.shopee.com.br/2VtlYDNVE7",
+   "desconto": 76,
+   "loja": "Clover boutique",
+   "categoria": "Vestidos",
+   "busca": "vestido longo festa"
+  },
+  {
    "nome": "Vestido Longo De Festa Feminino Elegante Super Promoção",
    "preco": 49.9,
    "foto": "https://cf.shopee.com.br/file/br-11134207-81ztm-mkmhh6ezk8ox05",
@@ -308,16 +318,6 @@
    "link": "https://s.shopee.com.br/1gKeYgQfus",
    "desconto": 57,
    "loja": "Bm___store",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Feminino Longo Festa Um Ombro Só Gola Alta Fenda Suplex Elegante",
-   "preco": 43.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mihft2svtsee50",
-   "link": "https://s.shopee.com.br/50b6WoDz9K",
-   "desconto": 56,
-   "loja": "MODAS.NAYR",
    "categoria": "Vestidos",
    "busca": "vestido longo festa"
   },
@@ -542,22 +542,22 @@
    "busca": "macacão feminino festa"
   },
   {
-   "nome": "Macacão Feminino Longo Elegante Pantalona Slim e Plus Size Alcinha Decote V Social Alfaiataria Duna Festas Casamentos",
-   "preco": 49.9,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259o-mte64fb65yiu55",
-   "link": "https://s.shopee.com.br/70MAuUtFUm",
-   "desconto": 44,
-   "loja": "Lanour MODA",
-   "categoria": "Vestidos",
-   "busca": "macacão feminino festa"
-  },
-  {
    "nome": "Macacão Feminino Longo Pantalona Ombro Único com Laço Elegante para Festa com Bolsos",
    "preco": 69.6,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820l7-mmsgy48dqn0k31",
    "link": "https://s.shopee.com.br/6q2kiBtspn",
    "desconto": 42,
    "loja": "AJJE ALIENS",
+   "categoria": "Vestidos",
+   "busca": "macacão feminino festa"
+  },
+  {
+   "nome": "Macacão Feminino Elegante Pantalona com Bojo | Tecido Duna Premium | Festa e Casamento",
+   "preco": 69.6,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ly-mmlxk2j4v6ro2b",
+   "link": "https://s.shopee.com.br/30q2998Tc8",
+   "desconto": 42,
+   "loja": "MUNOZ MODAS",
    "categoria": "Vestidos",
    "busca": "macacão feminino festa"
   },
@@ -685,7 +685,7 @@
    "nome": "Bloco De Construção De Natal Série Papai Noel Rena Quebra-Cabeça Montagem Tijolos Decoração De Mesa Brinquedos Infantis Para O Miúdo Presente",
    "preco": 6.55,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdyo-m13xoc765m5ae8",
-   "link": "https://s.shopee.com.br/8AY9w2W9ur",
+   "link": "https://s.shopee.com.br/BVt6JBEJI",
    "desconto": 93,
    "loja": "MagicMart.br",
    "categoria": "Decoração",
@@ -695,7 +695,7 @@
    "nome": "Capa de Porta Painel de Mesa Decoração de Natal Papai Noel Natalina",
    "preco": 18.9,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-ms4h9vh6xx51c2",
-   "link": "https://s.shopee.com.br/8Kra8LVWZu",
+   "link": "https://s.shopee.com.br/1CSu0BreH",
    "desconto": 79,
    "loja": "Celebra Arte",
    "categoria": "Decoração",
@@ -705,7 +705,7 @@
    "nome": "Cordão de Luzes LED Solar 10m/20m para Uso Externo, 8 Funções, Prova d'Água, Decoração de Natal",
    "preco": 49.99,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-82589-mgew8ukw0b2kba",
-   "link": "https://s.shopee.com.br/80EjjjWnFo",
+   "link": "https://s.shopee.com.br/11505q83cR",
    "desconto": 70,
    "loja": "LuxeElectra",
    "categoria": "Decoração",
@@ -795,129 +795,29 @@
    "nome": "Festão Aramado Galhos Verde Cru Enfeite de Natal Rattan Decoração Natalina Ambientes Diversos - XL3227",
    "preco": 29.99,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdvi-lzqk7nzoeh7u07",
-   "link": "https://s.shopee.com.br/8fUQWxUFu0",
+   "link": "https://s.shopee.com.br/LpJIcAayN",
    "desconto": 51,
    "loja": "VIA FLOWER",
    "categoria": "Decoração",
    "busca": "decoração de natal"
   },
   {
-   "nome": "【 exquisite Alta Qualidade 】 Snowflake Cartas Vermelhas Meias De Natal Pingentes De Árvore Ornamentos E Presentes",
-   "preco": 6.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rbmj-llesgk37bue543",
-   "link": "https://s.shopee.com.br/AUw4mE8heD",
-   "desconto": 97,
-   "loja": "Bigboom.br",
+   "nome": "Bota de Natal Decorativa 12 CM Vermelha e Dourada Enfeite Para porta e Árvore de natal.",
+   "preco": 16.5,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lc-muwsh47uv4si60",
+   "link": "https://s.shopee.com.br/80EkVgX38S",
+   "desconto": 45,
+   "loja": "Matriz Festas",
    "categoria": "Decoração",
    "busca": "árvore de natal"
   },
   {
-   "nome": "DIY Bloco De Construção De Natal Boneco De Neve Elk Papai Noel Modelo Micro Tijolo Árvore Decoração Crianças Brinquedo Presente",
-   "preco": 6.59,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-m13xxmtujkr2bd",
-   "link": "https://s.shopee.com.br/80EjndIDig",
-   "desconto": 93,
-   "loja": "MagicMart.br",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Flores De Natal Premiun  Arvore Artificial Decoração Enfeites Para Arvore de Natal Brilhante Luxo Pick Up",
-   "preco": 19.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8258x-msejixjr1ukke1",
-   "link": "https://s.shopee.com.br/2gDBkY9CoI",
-   "desconto": 78,
-   "loja": "TDG-IMPORT",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Kit 8 Enfeites Árvore Natal em Acrílico Espelhado Estrelas Natalinas Gravadas e Cordão Decorativo",
-   "preco": 19.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820md-mtzv9qtncr9f7d",
-   "link": "https://s.shopee.com.br/1gKeYiD0pw",
-   "desconto": 72,
-   "loja": "videcor",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Saia para Árvore de Natal 40cm 60cm 90cm Tapete Base Decorativa Vermelha Papai Noel Decoração Natalina",
-   "preco": 16.97,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8258u-mscq2j98q0asc0",
-   "link": "https://s.shopee.com.br/3B9SLT7InN",
-   "desconto": 72,
-   "loja": "VCOMMERCE_",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Árvore de Natal Premium Super Cheia Grande Luxo Decoração de Natal",
-   "preco": 129.97,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfyeoex5dudh03",
-   "link": "https://s.shopee.com.br/30q29A7w8K",
-   "desconto": 63,
-   "loja": "19BR SHOP",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Kit Flores de Natal para Decorar Árvore, Guirlanda e Festão",
-   "preco": 27.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lv-muxfgcip70n60c",
-   "link": "https://s.shopee.com.br/4fyG8E1akk",
-   "desconto": 60,
-   "loja": "Colpaq",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Fita De Natal Decoração De Árvore Malha Tule Rolo Tecido Pingente Feliz Para Casa",
-   "preco": 12.29,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-m1clvkpoqjo881",
-   "link": "https://s.shopee.com.br/6An3uyvsiA",
-   "desconto": 60,
-   "loja": "Vison Mall-BR",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Pingentes De Natal Elk Antler Árvore Ornamento Para Decoração De Feliz 2023 Casa De Ano Novo",
-   "preco": 3.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-22110-1htlmr5960jv72",
-   "link": "https://s.shopee.com.br/50b6Wq0K4m",
-   "desconto": 59,
-   "loja": "zxyouping18.br",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Kit 60/100 Bolas de Natal + Estrela Mista Lisas Glitter Decoração Enfeite Árvore de Natal LuvinCo",
-   "preco": 49.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-muwn1kq7sqgy35",
-   "link": "https://s.shopee.com.br/2qWbwr8ZTL",
-   "desconto": 58,
-   "loja": "LuvinCo",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
-   "preco": 109.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
-   "link": "https://s.shopee.com.br/3qP98h4lRR",
-   "desconto": 56,
-   "loja": "LuvinCo",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Saia para Árvore de Natal Redonda 75cm Feltro Vermelha e Dourado Base Decorativa com Laço",
-   "preco": 34.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lr-mtx5uoopw64j75",
-   "link": "https://s.shopee.com.br/4B1zXJ3Ulj",
-   "desconto": 50,
-   "loja": "Krioca ",
+   "nome": "Kit enfeite de Natal Vermelho e dourado com lacos e sinos mini adornos para árvore -  23 peças",
+   "preco": 18.13,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m8-mvrpbqosne9udc",
+   "link": "https://s.shopee.com.br/7Kz3iSZaUG",
+   "desconto": 30,
+   "loja": "Matriz Festas",
    "categoria": "Decoração",
    "busca": "árvore de natal"
   },
@@ -942,16 +842,6 @@
    "busca": "pisca pisca led natal"
   },
   {
-   "nome": "Pisca Pisca Natal 10m 100 Led Branco Quente Luzes 8 Funções Decoração Luz",
-   "preco": 17.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5vj94acfls75",
-   "link": "https://s.shopee.com.br/907GvaEyIT",
-   "desconto": 64,
-   "loja": "MB DOMINGOS",
-   "categoria": "Decoração",
-   "busca": "pisca pisca led natal"
-  },
-  {
    "nome": "5M Pisca Pisca Cascata Led Estrela Luxo Natal 8 Funções Decoração De Festa Natal Janela Sala",
    "preco": 69.99,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820lf-muxbvrlm4mbl43",
@@ -972,22 +862,22 @@
    "busca": "pisca pisca led natal"
   },
   {
+   "nome": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
+   "preco": 38.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
+   "link": "https://s.shopee.com.br/80Ei6M1kzU",
+   "desconto": 61,
+   "loja": "Onda Tropical1",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
    "nome": "10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v Conexão Macho Branco Frio Quente Pisca Pisca Enfeites de Natal",
    "preco": 62.99,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-mtgwtlf6mjurf5",
    "link": "https://s.shopee.com.br/AUw34wsEv5",
    "desconto": 60,
    "loja": "Supreo",
-   "categoria": "Decoração",
-   "busca": "pisca pisca led natal"
-  },
-  {
-   "nome": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
-   "preco": 42.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
-   "link": "https://s.shopee.com.br/80Ei6M1kzU",
-   "desconto": 57,
-   "loja": "Onda Tropical1",
    "categoria": "Decoração",
    "busca": "pisca pisca led natal"
   },
@@ -1042,6 +932,16 @@
    "busca": "pisca pisca led natal"
   },
   {
+   "nome": "Pisca Pisca de Natal Bola de Gelo LED USB 8 Modos de Luz 3m/6m Decoração Árvore de Natal Quente Branco Frio Colorido",
+   "preco": 37.9,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-82598-muke29j5c3yg58",
+   "link": "https://s.shopee.com.br/LpGyGUwYJ",
+   "desconto": 50,
+   "loja": "Zafielle",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
    "nome": "50/30/20/10Pcs Simulação De Natal Ramo De Bagas Vermelhas-Estame De Baga De Azevinho Artificial Enfeites De Guirlanda De Plantas Falsas-Árvore Decoração De Festa Em Casa",
    "preco": 26.99,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdxf-lzvr5bkh500yc0",
@@ -1055,9 +955,19 @@
    "nome": "Kit 30 Pçs Flores Natalinas Artificiais com Glitter 14cm, Enfeites Decorativos para Árvore Guirlanda e Arranjos de Natal",
    "preco": 35.99,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-8259t-mtni8daefgnaa4",
-   "link": "https://s.shopee.com.br/1gKeYiqg3O",
+   "link": "https://s.shopee.com.br/8fURDxDjT0",
    "desconto": 70,
    "loja": "Domora Casa",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "24 Flores Artificiais de Natal Vermelho e Dourado com Glitter 14cm Decoração Árvore Guirlanda Festão",
+   "preco": 21.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m7-mtdqtx0e19fk5b",
+   "link": "https://s.shopee.com.br/BVt6Kk5iB",
+   "desconto": 63,
+   "loja": "Lu Utilites",
    "categoria": "Decoração",
    "busca": "guirlanda de natal"
   },
@@ -1095,7 +1005,7 @@
    "nome": "Enfeite de Natal Grinch para Porta de Entrada Placa Redonda Guirlanda Pendurador Decoração Parede",
    "preco": 16.46,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820m7-mtjw3evk45c1a9",
-   "link": "https://s.shopee.com.br/BVqlxwO5x",
+   "link": "https://s.shopee.com.br/2VtnscbCyf",
    "desconto": 61,
    "loja": "DECORE JL PAPEL DE PAREDE",
    "categoria": "Decoração",
@@ -1145,26 +1055,16 @@
    "nome": "Decorações De Natal Guirlanda De Ouropel Verde Vermelho 2M Com Enfeites De Boneco De Gengibre De Papai Noel , Metálica D",
    "preco": 10.83,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-821ed-mghsnrulqvpk06",
-   "link": "https://s.shopee.com.br/1W1EMPrJOL",
+   "link": "https://s.shopee.com.br/9AQhosBpS5",
    "desconto": 47,
    "loja": "VBS Casa e Decoração",
    "categoria": "Decoração",
    "busca": "guirlanda de natal"
   },
   {
-   "nome": "Guirlanda Natalina Decorada de Luxo 32cm - Enfeite de Natal Completo para Porta e Decoração",
-   "preco": 109.0,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2tgqd0pddzc0",
-   "link": "https://s.shopee.com.br/1CQZex1Qu",
-   "desconto": 45,
-   "loja": "Mix Mania.br",
-   "categoria": "Decoração",
-   "busca": "guirlanda de natal"
-  },
-  {
    "nome": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de Couro para Trabalho e Festa",
    "preco": 69.98,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lh-mswgis250h6vb6",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lk-mwaxz4a3uigxd5",
    "link": "https://s.shopee.com.br/5VXOlIP0Gm",
    "desconto": 90,
    "loja": "Romantic Crown.02",
@@ -1382,22 +1282,22 @@
    "busca": "brinco feminino"
   },
   {
-   "nome": "Kit C/ 04 Acessórios Cosplay Audrey Hepburn Acessórios de Festa Anos 50/60 Retrô Com Óculos Lenço Colar Brinco",
-   "preco": 31.9,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8258q-msjwn95r3k7e26",
-   "link": "https://s.shopee.com.br/9zzmU32wxo",
-   "desconto": 51,
-   "loja": "G SILVER",
-   "categoria": "Acessórios",
-   "busca": "brinco feminino"
-  },
-  {
    "nome": "Nova Tendência Garras Brincos De Com Pedra De Cristal Design Moderno Moda Acessórios Versáteis Jóias Femininas",
    "preco": 10.2,
    "foto": "https://cf.shopee.com.br/file/cn-11134207-7qukw-li1gii0do6ara2",
    "link": "https://s.shopee.com.br/BVqlyeNui",
    "desconto": 50,
    "loja": "Fashionofficialjewelry.br",
+   "categoria": "Acessórios",
+   "busca": "brinco feminino"
+  },
+  {
+   "nome": "Moda 5 Pçs/Set 18K Ouro Preto Trevo Folha Flor Sorte Pulseira Colar Anel Brincos Conjuntos Para Jóias Femininas",
+   "preco": 13.99,
+   "foto": "https://cf.shopee.com.br/file/cn-11134207-820l4-meb8q3tj5bevc0",
+   "link": "https://s.shopee.com.br/gS7MtcTtt",
+   "desconto": 50,
+   "loja": "zhengli.br",
    "categoria": "Acessórios",
    "busca": "brinco feminino"
   }
