@@ -1,46 +1,6 @@
 {
- "atualizado": "21/12/2026 18:15",
+ "atualizado": "21/12/2026 23:50",
  "produtos": [
-  {
-   "nome": "Pulseira Simples Com Nó Letras/Pulseiras De Presente De Dama De Honra , Presentes Para Namoradas , Casal/A-Z",
-   "preco": 5.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134201-820lp-mqx87yvu1zif64",
-   "link": "https://s.shopee.com.br/3VmkUiubjh",
-   "desconto": 94,
-   "loja": "wzhsp.br",
-   "categoria": "Casal",
-   "busca": "presente namorada"
-  },
-  {
-   "nome": "Pulseira Simples Com Nó 26 Letras/Pulseiras De Presente De Dama De Honra , Presentes Para Namoradas , Casal .",
-   "preco": 5.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134201-820lt-mqye5x03gljac1",
-   "link": "https://s.shopee.com.br/1BOpiR3UTX",
-   "desconto": 93,
-   "loja": "fpc625.br",
-   "categoria": "Casal",
-   "busca": "presente namorada"
-  },
-  {
-   "nome": "Relógio Masculino Aço inox A PROVA D'ÁGUA Conjunto c/ Corrente + Pulseira e Pingente Presente Pais Namorado (Só relógio)",
-   "preco": 21.29,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-820mh-mnohz3s5b7k6be",
-   "link": "https://s.shopee.com.br/1qeWVf0x7j",
-   "desconto": 79,
-   "loja": "JáGostei",
-   "categoria": "Casal",
-   "busca": "presente namorada"
-  },
-  {
-   "nome": "5/10/15 Sacos de Presente PVC Transparente com Alças Reutilizáveis para Dia dos Namorados Festa Junina Aniversário",
-   "preco": 19.66,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lf-mwmk8cn5oef687",
-   "link": "https://s.shopee.com.br/4qI8Wwl6Q2",
-   "desconto": 78,
-   "loja": "Dream Box Casa",
-   "categoria": "Casal",
-   "busca": "presente namorada"
-  },
   {
    "nome": "Pulseira Simples Com Nó Letras/Pulseiras De Presente De Dama De Honra , Presentes Para Namoradas , Casal/A-Z",
    "preco": 5.99,
@@ -302,6 +262,16 @@
    "busca": "presente natal mulher"
   },
   {
+   "nome": "Relicário Colar Com Foto Nossa Senhora Aparecida Com 2 Fotos + Caixa de Presente Amigo Secreto Presente Natal",
+   "preco": 47.9,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-82611-mkzgzp08ouf785",
+   "link": "https://s.shopee.com.br/4VfGOF9ndH",
+   "desconto": 70,
+   "loja": "Maison D'or",
+   "categoria": "Natal",
+   "busca": "presente natal mulher"
+  },
+  {
    "nome": "Conjunto Feminino Coração Dourado com Pérola Sintética Colar Brincos e Anel Bijuteria Fina Kit Presente Namorada",
    "preco": 27.97,
    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-meg29lu5fksi01",
@@ -312,14 +282,34 @@
    "busca": "presente natal mulher"
   },
   {
-   "nome": "MOJOY Cristal Dewdrop Colar Brinco WaterDrop Clavícula Corrente Festa De Natal Joias Presente Para Mulher",
-   "preco": 11.96,
-   "foto": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfuyy65bl2q0f7",
-   "link": "https://s.shopee.com.br/3qPd3GaMDI",
-   "desconto": 50,
-   "loja": "MOJOY JEWELRY.br",
+   "nome": "NOOKRODGE Pulseira Magnética de Cobre para Homens, Ajustável e Hipoalergênica.Presente de Natal.",
+   "preco": 62.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-mqpznat6bmdff7",
+   "link": "https://s.shopee.com.br/8VBQRyRdg3",
+   "desconto": 79,
+   "loja": "MAVIO",
    "categoria": "Natal",
-   "busca": "presente natal mulher"
+   "busca": "presente natal homem"
+  },
+  {
+   "nome": "Estoque Pronto LED Silicone À Prova D'água Relógios Baratos Casual Homens Mulheres Relógio Digital Presente De Natal",
+   "preco": 10.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-7qvdv-lifrsvdxl24gb5",
+   "link": "https://s.shopee.com.br/3g6CqxazYH",
+   "desconto": 76,
+   "loja": "E7S fone de ouvido sem fio original",
+   "categoria": "Natal",
+   "busca": "presente natal homem"
+  },
+  {
+   "nome": "Colar Minimalista Com Pingente De Cruz Para Homens , Joias Elegantes , Presente De Natal E Aniversário",
+   "preco": 13.42,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-823pp-mp4le6xfdez318",
+   "link": "https://s.shopee.com.br/907h2tPjfC",
+   "desconto": 58,
+   "loja": "Value Choice",
+   "categoria": "Natal",
+   "busca": "presente natal homem"
   },
   {
    "nome": "Kit 3 Body Sprays Masculinos Malbeck + Kayak + Essencialle 3x200ml | Perfume Amadeirado • Presente Premium",
@@ -362,12 +352,12 @@
    "busca": "presente natal criança"
   },
   {
-   "nome": "6pcs Decoração de Natal Mini Carrossel Cavalo Pingente Enfeites Xmas Crianças Partido Brinquedos Presentes de Ano Novo",
-   "preco": 45.95,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdye-lzws8p4jcjd2d6",
-   "link": "https://s.shopee.com.br/8fUqeHmw0N",
-   "desconto": 72,
-   "loja": "Guojianhua.br",
+   "nome": "Kit Enfeites Mini Resina Natal, Figuras Papai Noel Boneco de Neve, Presente Artesanal para Crianças",
+   "preco": 5.61,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259g-msjz3t4u00eie4",
+   "link": "https://s.shopee.com.br/4fyiKdljl1",
+   "desconto": 71,
+   "loja": "NASCAR.br",
    "categoria": "Natal",
    "busca": "presente natal criança"
   },
@@ -422,32 +412,32 @@
    "busca": "vestido réveillon"
   },
   {
-   "nome": "Vestido Feminino Curto Soltinho Social Manga Flare Natal Festa Ano Novo Confraternização Réveillon 2026",
-   "preco": 78.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mwhftz6tvlkwc2",
-   "link": "https://s.shopee.com.br/3LTLmJLsvm",
-   "desconto": 39,
-   "loja": "Swiss Boutique",
+   "nome": "Vestido Longo Feminino Tomara que Caia Lastex Estampado Floral Tropical Verão 2027 Natal Réveillon Praia Vestido Farn",
+   "preco": 79.97,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ld-mv6kuhqj6t4w7f",
+   "link": "https://s.shopee.com.br/2qX3DdsV53",
+   "desconto": 47,
+   "loja": "E. Moda",
    "categoria": "Réveillon",
    "busca": "vestido réveillon"
   },
   {
-   "nome": "Vestido Longo Feminino Alcinha Viscolycra Bolsos Réveillon Ano Novo Verão Zipituka 1014",
-   "preco": 79.9,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-82580-mrp99f2ccmbkf8",
-   "link": "https://s.shopee.com.br/4B2SlqIiEl",
-   "desconto": 33,
-   "loja": "Moda em Cianorte",
+   "nome": "Vestido Longo Liso de Festa Tomara que Caia com Lastex Liso em Linho Verão Réveillon",
+   "preco": 52.8,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-82589-mw7crgrb2ux276",
+   "link": "https://s.shopee.com.br/1LiFQsyD7c",
+   "desconto": 41,
+   "loja": "MissFashion",
    "categoria": "Réveillon",
    "busca": "vestido réveillon"
   },
   {
-   "nome": "Vestido Longo Feminino Elegante Gola Alta Frente Única Costas Nuas Soltinho Luxuoso Festa Fim de Ano Réveillon",
-   "preco": 56.0,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820l5-mrae7gzumfwlc7",
-   "link": "https://s.shopee.com.br/30qVNhN9bc",
-   "desconto": 20,
-   "loja": "lollaperrute",
+   "nome": "Vestido de Natal Longo com Babados e Lastex Moda Feminina Elegante Tendência Moderna Linho Réveillon",
+   "preco": 52.8,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825b1-mtya6tx1dxje59",
+   "link": "https://s.shopee.com.br/4B2Qo5nQNR",
+   "desconto": 41,
+   "loja": "MissFashion",
    "categoria": "Réveillon",
    "busca": "vestido réveillon"
   },
@@ -530,6 +520,46 @@
    "loja": "Capricho&Store",
    "categoria": "Réveillon",
    "busca": "conjunto réveillon"
+  },
+  {
+   "nome": "SHORT SAIA CINTURA ALTA FENDA LATERAL MODA VERÃO VERMELHA BRANCA PRETO look Natal, look ano novo, look Reveillon",
+   "preco": 32.0,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-md34ri99dnaqb5",
+   "link": "https://s.shopee.com.br/50bYHamTvZ",
+   "desconto": 54,
+   "loja": "kyara_modas",
+   "categoria": "Réveillon",
+   "busca": "roupa branca réveillon"
+  },
+  {
+   "nome": "Camisa Gola Polo Alta Qualidade 100% Algodão Camiseta básica Masculina Branca Fim de ano Réveillon Natal",
+   "preco": 36.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m9-mwnda0wq6jured",
+   "link": "https://s.shopee.com.br/30qTtuu5zF",
+   "desconto": 47,
+   "loja": "KROM.MODAS",
+   "categoria": "Réveillon",
+   "busca": "roupa branca réveillon"
+  },
+  {
+   "nome": "Short com Saia Longa de Tule Branca Feminina Estilo Réveillon Praia Chá de Bebê e Revelação Festas e Aniversários",
+   "preco": 79.74,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lk-mv5foxy64rup60",
+   "link": "https://s.shopee.com.br/3qPatRqvIS",
+   "desconto": 43,
+   "loja": "Bia showroom",
+   "categoria": "Réveillon",
+   "busca": "roupa branca réveillon"
+  },
+  {
+   "nome": "Kit Calcinhas Fim de ano Reveillon Feminino e Natal Amarela Vermelha branca Fio Duplo trás sorte Cores look Ano Novo",
+   "preco": 37.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m0-mumpozef7lkyc7",
+   "link": "https://s.shopee.com.br/2gDdVIvMfD",
+   "desconto": 28,
+   "loja": "TJ Vip Lingerie Atacado",
+   "categoria": "Réveillon",
+   "busca": "roupa branca réveillon"
   },
   {
    "nome": "Kit Decoração Ano Novo 2027 Balão Numeral 40cm ou 80cm + 2 Cortinas + 10 Balões Réveillon Festa",
