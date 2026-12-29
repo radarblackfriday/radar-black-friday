@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 14:34",
+ "atualizado": "29/12/2026 20:57",
  "produtos": [
   {
    "nome": "Vestido Infantil Menina Princesa Vermelho  Natal Listrado Barrado Varias Cores para Festas De Natal",
@@ -72,32 +72,22 @@
    "busca": "vestido de natal"
   },
   {
+   "nome": "Vestido Longo Feminino Elegante Decote Assimétrico Fenda Lateral Justo Moda para formatura, festas, encontros e natal",
+   "preco": 60.0,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-mwcaj4aet81t65",
+   "link": "https://s.shopee.com.br/3BA5LToTnn",
+   "desconto": 60,
+   "loja": "Luna Moda Feminina LTDA",
+   "categoria": "Vestidos",
+   "busca": "vestido de natal"
+  },
+  {
    "nome": "Vestido Longo Estampado Laise Elegante Leve Confortável tecido Premium NATAL REVEILLÃO ENTREGA RAPID",
    "preco": 76.0,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820me-mwlh0qh7wg01ae",
    "link": "https://s.shopee.com.br/LptyGzGYU",
    "desconto": 60,
    "loja": "Valeska Moda Moderna",
-   "categoria": "Vestidos",
-   "busca": "vestido de natal"
-  },
-  {
-   "nome": "Macaquinho Plus Size Vestido Amarraçao Verao Leve Fresco Praia Com Bojo Short",
-   "preco": 64.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mx9paham8q2qc7",
-   "link": "https://s.shopee.com.br/30qf9Ap78k",
-   "desconto": 57,
-   "loja": "Charme de Maria",
-   "categoria": "Vestidos",
-   "busca": "vestido de natal"
-  },
-  {
-   "nome": "Vestido Longo Feminino Elegante Decote Assimétrico Fenda Lateral Justo Moda para formatura, festas, encontros e natal",
-   "preco": 64.5,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-mwcaj4aet81t65",
-   "link": "https://s.shopee.com.br/3BA5LToTnn",
-   "desconto": 57,
-   "loja": "Luna Moda Feminina LTDA",
    "categoria": "Vestidos",
    "busca": "vestido de natal"
   },
@@ -122,196 +112,6 @@
    "busca": "vestido de natal"
   },
   {
-   "nome": "Vestido Longo De Festa Feminino Elegante Super Promoção",
-   "preco": 49.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-81ztm-mkmhh6ezk8ox05",
-   "link": "https://s.shopee.com.br/4VfSpP6YUM",
-   "desconto": 68,
-   "loja": "estilodellasatacado",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido feminino Várias Formas Multiuso Infinity Longo Festa Madrinha Casamento Formatura Batizado",
-   "preco": 29.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-823rs-mon15xcdi0i3d5",
-   "link": "https://s.shopee.com.br/7pvunWtrio",
-   "desconto": 67,
-   "loja": "foryou moda feminina",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "vestido Longo Várias Formas Infinity Multiformas Festas Roupa de Casamento Madrinhas Formatura",
-   "preco": 29.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-823ov-momxk3qskh6ped",
-   "link": "https://s.shopee.com.br/6VQXD4ywQg",
-   "desconto": 67,
-   "loja": "foryou moda feminina",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Feminino Midi Frente Unica Costa Nua de Festa Casamento Madrinha Formatura Branco Plus Size",
-   "preco": 29.69,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820m9-mpa71g3cy4nad0",
-   "link": "https://s.shopee.com.br/8VBbakrKMk",
-   "desconto": 63,
-   "loja": "GRA JEANS OFICIAL",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Multiformas Feminino 150 Formas de Uso para Festa Casamento Madrinha Formatura Plus Size",
-   "preco": 32.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu4zgqvo0mlcae",
-   "link": "https://s.shopee.com.br/8poRzMq3gq",
-   "desconto": 63,
-   "loja": "wistlefashion",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Feminino Costa Nua Midi Inverno Elegante de Festa Plus Size Praia",
-   "preco": 29.69,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lf-mp70jdh2wqh14e",
-   "link": "https://s.shopee.com.br/9ARINyon0w",
-   "desconto": 63,
-   "loja": "GRA JEANS OFICIAL",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Gola Alta Com Costa Nua Frente Única Formatura Festa Madrinha Civil",
-   "preco": 29.69,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lj-mp1pci1km0hxd6",
-   "link": "https://s.shopee.com.br/5VY01F2kSO",
-   "desconto": 63,
-   "loja": "GRA JEANS OFICIAL",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Costa Nua Gola Alta Frente Única Formatura Festa Madrinha Civil Noivado Plus Size",
-   "preco": 29.69,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820ld-mpa8tlyxp62u1f",
-   "link": "https://s.shopee.com.br/5qAqPr1TmU",
-   "desconto": 63,
-   "loja": "GRA JEANS OFICIAL",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Frente Unica Feminino Costa Nua de Festa Casamento Madrinha Formatura Plus Size",
-   "preco": 29.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2xqfvei51cc0",
-   "link": "https://s.shopee.com.br/4LM2d67BpL",
-   "desconto": 62,
-   "loja": "DG FASHION",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Longo Costa Nua Gola Alta Frente Única Formatura Festa Madrinha Civil Noivado Plus Size",
-   "preco": 29.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259k-msms5p8d6wp6e1",
-   "link": "https://s.shopee.com.br/5Av9cd418Y",
-   "desconto": 62,
-   "loja": "DG FASHION",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Feminino Longo Festa Um Ombro Só Gola Alta Fenda Suplex Elegante",
-   "preco": 46.7,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mihft2svtsee50",
-   "link": "https://s.shopee.com.br/6q3NbgxfkW",
-   "desconto": 53,
-   "loja": "MODAS.NAYR",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Feminino Longo Saia 3 Maria Manga com Babado Festa Formatura Evangélico Madrinha",
-   "preco": 69.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820m4-muv2j2ymolc2b0",
-   "link": "https://s.shopee.com.br/4B2cQn7pAG",
-   "desconto": 53,
-   "loja": "SOLUNA MODAS",
-   "categoria": "Vestidos",
-   "busca": "vestido longo festa"
-  },
-  {
-   "nome": "Vestido Tubinho Feminino Justo Curto Alcinha Fina Básico Casual Festa Balada Verão",
-   "preco": 18.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820ll-msr3mimmoiyv36",
-   "link": "https://s.shopee.com.br/1W1rFtzd68",
-   "desconto": 68,
-   "loja": "rafristal_fashion",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Feminino Curto Festa de Alcinha Soltinho Conforto Leve Casual Fluido",
-   "preco": 39.93,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-mp9vxnsth2itd6",
-   "link": "https://s.shopee.com.br/7pvunXbWEv",
-   "desconto": 64,
-   "loja": "Amora Verde",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Feminino Curto Festa Elegante Frente Unica Gola Alta Babado ASSIMETRICO",
-   "preco": 29.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lg-mtlpuy0rhfk0e6",
-   "link": "https://s.shopee.com.br/8KsBOSZcEK",
-   "desconto": 62,
-   "loja": "Estilosa Modas.",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Curto Gola Alta Frente Única Festa Assimétrico Leve Casual Duna Leve Não Amassa",
-   "preco": 34.99,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lo-msz2aq8xpati9b",
-   "link": "https://s.shopee.com.br/7VJ4Ovcmut",
-   "desconto": 56,
-   "loja": "Estilosa Modas.",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "VESTIDO FEMININO CURTO DE FESTA COM BABADOS E OMBRO ASSIMETRICO",
-   "preco": 55.2,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820m8-mnnkgfaffsaqaf",
-   "link": "https://s.shopee.com.br/AKdFm8S0Ae",
-   "desconto": 54,
-   "loja": "TIENDA VIRTUAL ADA",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Feminino Curto para Festa Elegante Frente Única Costa Nua Rodado",
-   "preco": 39.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-mt0d6m4c9vk479",
-   "link": "https://s.shopee.com.br/A00PNWTGqc",
-   "desconto": 53,
-   "loja": "Lady-Pink",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Curto Feminino Justo Sem Alça Colado Festa Balada Casual Verão Suplex",
-   "preco": 19.8,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lj-ms2zsw33a4g52b",
-   "link": "https://s.shopee.com.br/5qAqPrj8Ib",
-   "desconto": 50,
-   "loja": "emperialstore",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
    "nome": "VESTIDO CURTO DUAS CAMADAS IDEAL PARA OCACIONES ESPECIAIS,FESTAS,FORMATURAS NATAL, ANO NOVO,MODA TENDENCIA 2026",
    "preco": 79.46,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820li-mtrah74qhfr55e",
@@ -319,47 +119,7 @@
    "desconto": 47,
    "loja": "CHIC ESTILO",
    "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Macaquinho Feminino Curto Alcinha Com Bojo Soltinho Verão Festa Praia Macaquinho Short Saia Liso P ao GG Natal",
-   "preco": 77.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820m2-mwld53den2tf0e",
-   "link": "https://s.shopee.com.br/3g6LwOmZmw",
-   "desconto": 44,
-   "loja": "Goli Shop",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Curto Moda Gringa Elegante Modelador Casual Festa",
-   "preco": 19.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1yg2hm99eu732",
-   "link": "https://s.shopee.com.br/9fNYyuUXWS",
-   "desconto": 43,
-   "loja": "Lorz Fashion",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Infantil Festa Luxo Jardim Encantado Borboletas Aniversário Princesa Curto",
-   "preco": 99.98,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820le-mwlfskmm15hebb",
-   "link": "https://s.shopee.com.br/80FKzqasuI",
-   "desconto": 41,
-   "loja": "Algodão_ Doce",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
-  },
-  {
-   "nome": "Vestido Curto Feminino Ombro Só Costas Abertas Decote Assimétrico Festa Balada Verão",
-   "preco": 53.94,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lq-mu1ayi81c4qq3e",
-   "link": "https://s.shopee.com.br/9pgzBDTuBV",
-   "desconto": 40,
-   "loja": "DMFASHION_",
-   "categoria": "Vestidos",
-   "busca": "vestido curto festa"
+   "busca": "vestido de natal"
   },
   {
    "nome": "Macacão Maria k Feminino Alça com Bolsos Decote V Elegante Réveillon Ano Novo Festa Ceia",
@@ -412,7 +172,7 @@
    "busca": "macacão feminino festa"
   },
   {
-   "nome": "Macacão Feminino para Festa Social Pantalona Bojo Crepe Duna P ao GG Plus Size Até 46 Envio Imediato",
+   "nome": "Macacão Feminino para Festa Social Pantalona Bojo Crepe Duna P ao GG Plus Size 38 ao 46 Verão",
    "preco": 64.89,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-mo2p3p2hvxfma3",
    "link": "https://s.shopee.com.br/Lpts6daMC",
@@ -462,22 +222,22 @@
    "busca": "macacão feminino festa"
   },
   {
+   "nome": "Vestido Macaquinho Feminino Curto Alcinha Com Bojo Soltinho Verão Festa Praia Macaquinho Short Saia Liso P ao GG Natal",
+   "preco": 77.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lq-mxb328q5jytce6",
+   "link": "https://s.shopee.com.br/3g6LwOmZmw",
+   "desconto": 44,
+   "loja": "Goli Shop",
+   "categoria": "Vestidos",
+   "busca": "macacão feminino festa"
+  },
+  {
    "nome": "Macacão Feminino Longo Pantalona Ombro Único com Laço Elegante para Festa com Bolsos",
    "preco": 69.6,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820l7-mmsgy48dqn0k31",
    "link": "https://s.shopee.com.br/gSkGicJgM",
    "desconto": 42,
    "loja": "AJJE ALIENS",
-   "categoria": "Vestidos",
-   "busca": "macacão feminino festa"
-  },
-  {
-   "nome": "Macacão Feminino Elegante Pantalona com Bojo | Tecido Duna Premium | Festa e Casamento",
-   "preco": 69.6,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820ly-mmlxk2j4v6ro2b",
-   "link": "https://s.shopee.com.br/2BHZWpAukE",
-   "desconto": 42,
-   "loja": "MUNOZ MODAS",
    "categoria": "Vestidos",
    "busca": "macacão feminino festa"
   },
@@ -545,7 +305,7 @@
    "nome": "Conjunto Short Saia Tule Longa Réveillon Fenda Top Faixa Cropped Moda Praia Verão Feminino",
    "preco": 72.9,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-ms0ccsb7f6yvcc",
-   "link": "https://s.shopee.com.br/9fNbCkJOcw",
+   "link": "https://s.shopee.com.br/50bnEMaxWv",
    "desconto": 48,
    "loja": "dmayaStore",
    "categoria": "Vestidos",
@@ -602,6 +362,126 @@
    "busca": "conjunto feminino réveillon"
   },
   {
+   "nome": "Bloco De Construção De Natal Série Papai Noel Rena Quebra-Cabeça Montagem Tijolos Decoração De Mesa Brinquedos Infantis Para O Miúdo Presente",
+   "preco": 6.55,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdyo-m13xoc765m5ae8",
+   "link": "https://s.shopee.com.br/7VJ4Owq44D",
+   "desconto": 93,
+   "loja": "MagicMart.br",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Capa de Porta Painel de Mesa Decoração de Natal Papai Noel Natalina",
+   "preco": 18.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-ms4h9vh6xx51c2",
+   "link": "https://s.shopee.com.br/7fcUbFpQjG",
+   "desconto": 79,
+   "loja": "Celebra Arte",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "1/2/5 Pcs Colorido Fio Fada 2M Com Luzes Led Fada Para Decoração De Casa e Natal Festa",
+   "preco": 7.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8257v-mwiae3ykz1u9e8",
+   "link": "https://s.shopee.com.br/80FKzroA36",
+   "desconto": 74,
+   "loja": "1000 Coisas Variedades",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "1/2/5/10 Pcs Colorido Fio Fada 2M Com Luzes Led Fada Para Decoração De Casa e Natal Festa",
+   "preco": 7.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825ao-mu7dow70hmgw59",
+   "link": "https://s.shopee.com.br/6q3NbisbQ1",
+   "desconto": 74,
+   "loja": "INFINITY COMERCIO DE VARIEDADES",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Fio De Fada De 2M Com Luzes De Fadas Led Para Decoração De Casa E Festa De Natal",
+   "preco": 5.99,
+   "foto": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4sgd4jezwzf9c",
+   "link": "https://s.shopee.com.br/9pgzBEhBKN",
+   "desconto": 63,
+   "loja": "HONG11.br",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Flores De Natal Premium  Arvore Artificial Decoração Enfeites Para Arvore de Natal Brilhante Luxo Pick Up",
+   "preco": 32.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8258x-msejixjr1ukke1",
+   "link": "https://s.shopee.com.br/8KsBOTmtNC",
+   "desconto": 63,
+   "loja": "MMS-IMP",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Projetor LED Natalino 16 Temas Luzes de Natal Desenhos Coloridos Rotação 270° Decoração Casa Jardim Parede Festa",
+   "preco": 39.88,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lg-mtw3amr9o4xu08",
+   "link": "https://s.shopee.com.br/8fV1n5lchI",
+   "desconto": 60,
+   "loja": "PENGFA TECH LTDA",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Kit com 2/5/10/20 Fio de Fada 2 Metros Led Para Decoração Festa Natal Arte Presente Ambiente Decorado Charme Baterias",
+   "preco": 9.9,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825av-mtol4wyyb1tu03",
+   "link": "https://s.shopee.com.br/5VY01Gxg7t",
+   "desconto": 56,
+   "loja": "ANA 001",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Cortina de Led Luz USB 3x3m 300 LEDs ou 4x3m 360 LEDs com Controle Remoto Quente Frio ou Colorido",
+   "preco": 25.59,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l7-mu231vv29fcxe1",
+   "link": "https://s.shopee.com.br/907tmwKAZX",
+   "desconto": 54,
+   "loja": "PICOMERCE",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Cortina de Luz LED Natal Pisca Pisca Cascata 5m 148 LEDs Decoração Natalina para Janela Porta Parede",
+   "preco": 69.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ld-mtp0rmc3egw2f1",
+   "link": "https://s.shopee.com.br/80FLSSgJfR",
+   "desconto": 53,
+   "loja": "RITA BOUTIQUES-999",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "1/5/10 Pc 2M Fio De Fada Com Luzes De Fadas Led Para Decoração De Casa E Festa De Natal",
+   "preco": 7.99,
+   "foto": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4sgifd5qvnfe6",
+   "link": "https://s.shopee.com.br/AUwfySedyZ",
+   "desconto": 51,
+   "loja": "SZFG1.br",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
+   "nome": "Festão Aramado Galhos Verde Cru Enfeite de Natal Rattan Decoração Natalina Ambientes Diversos - XL3227",
+   "preco": 48.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdvi-lzqk7nzoeh7u07",
+   "link": "https://s.shopee.com.br/5LEZoxyJSq",
+   "desconto": 51,
+   "loja": "VIA FLOWER",
+   "categoria": "Decoração",
+   "busca": "decoração de natal"
+  },
+  {
    "nome": "DIY Bloco De Construção De Natal Boneco De Neve Elk Papai Noel Modelo Micro Tijolo Árvore Decoração Crianças Brinquedo Presente",
    "preco": 6.59,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-m13xxmtujkr2bd",
@@ -648,16 +528,6 @@
    "link": "https://s.shopee.com.br/9ARIO1RZyJ",
    "desconto": 69,
    "loja": "LuvinCo",
-   "categoria": "Decoração",
-   "busca": "árvore de natal"
-  },
-  {
-   "nome": "Flores De Natal Premium  Arvore Artificial Decoração Enfeites Para Arvore de Natal Brilhante Luxo Pick Up",
-   "preco": 32.99,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8258x-msejixjr1ukke1",
-   "link": "https://s.shopee.com.br/8KsBOTmtNC",
-   "desconto": 63,
-   "loja": "MMS-IMP",
    "categoria": "Decoração",
    "busca": "árvore de natal"
   },
@@ -722,12 +592,252 @@
    "busca": "árvore de natal"
   },
   {
-   "nome": "Guirlanda de Natal MDF 25cm Placa Enfeite de Porta Decoração Natalina Presépio Papai Noel Sagrada Família",
-   "preco": 19.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820l7-mru609t8rvgn79",
-   "link": "https://s.shopee.com.br/2BHZX87E5u",
+   "nome": "Saia Tapete Base Árvore De Natal Decoração Papai Noel Enfeite Natalino Luxo LuvinCo",
+   "preco": 24.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lk-mtnu9cc1knb5cd",
+   "link": "https://s.shopee.com.br/1D3TB0TZg",
    "desconto": 47,
-   "loja": "LexMar Laser",
+   "loja": "LuvinCo",
+   "categoria": "Decoração",
+   "busca": "árvore de natal"
+  },
+  {
+   "nome": "Pisca Pisca Natal 10m 80 Led Branco Quente 20 Led  strobo Luzes / 8 Funções 20-30M Decoração Luz",
+   "preco": 26.99,
+   "foto": "https://cf.shopee.com.br/file/cn-11134207-820l4-mt7wagvk2xvm48",
+   "link": "https://s.shopee.com.br/7fcV3qhaLj",
+   "desconto": 78,
+   "loja": "Urban-Box",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Pisca Pisca Natal 10m 100 Led Branco Quente Luzes 8 Funções Decoração Luz",
+   "preco": 15.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5vj94acfls75",
+   "link": "https://s.shopee.com.br/7KzefEir1d",
+   "desconto": 68,
+   "loja": "MB DOMINGOS",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
+   "preco": 32.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
+   "link": "https://s.shopee.com.br/AAJq2RY4Gu",
+   "desconto": 67,
+   "loja": "Onda Tropical1",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "LED Cortina luz led pisca pisca de natal ao Luzes Pisca Cascata Decoração Branco Quente Janela",
+   "preco": 25.0,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lh-mudnxmogs077a2",
+   "link": "https://s.shopee.com.br/60UH4mnvjF",
+   "desconto": 64,
+   "loja": "CHUANGXIN",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110v / 220v - 99P",
+   "preco": 11.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-m0yj94qxv1hjb2",
+   "link": "https://s.shopee.com.br/9V49FDabcq",
+   "desconto": 60,
+   "loja": "99 Presentes",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v Conexão Macho Branco Frio Quente Pisca Pisca Enfeites de Natal",
+   "preco": 62.97,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-mtgwtlf6mjurf5",
+   "link": "https://s.shopee.com.br/9Kkj2ubExp",
+   "desconto": 60,
+   "loja": "Supreo",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Pisca Pisca de Natal Cordão 100 Leds 10 m 8 Funçõe Fio Transparente/Verde 110V",
+   "preco": 12.5,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lc-mubdxr4qsbnm3e",
+   "link": "https://s.shopee.com.br/8VBc3NePeY",
+   "desconto": 57,
+   "loja": "ASINA CASA E DECORAÇAO",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Kit 2 Pisca Pisca Natal 100 Leds 10M 8 Funções Colorido Arvore Fio Transparente 110v",
+   "preco": 29.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m7-mvyx3oyynapu38",
+   "link": "https://s.shopee.com.br/6q3O4Jkl2a",
+   "desconto": 57,
+   "loja": "FLPSTORE",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Cascata Natal 10m 400 LEDs Pisca Pisca 8 Funções/Fixo à Prova d'Água Uso Externo Decoração Natal 110V 220V Conector M/F",
+   "preco": 66.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134211-820lr-mtqj3f4cfrb588",
+   "link": "https://s.shopee.com.br/5VY0TrppkC",
+   "desconto": 55,
+   "loja": "KVLife",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Pisca Pisca 100 LEDs 10m 8 Funções Natal Fio Transparente Verde Branco Quente 127V Cordão Janela Arvore",
+   "preco": 13.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8225z-mhtnyl02l0jocd",
+   "link": "https://s.shopee.com.br/6VQXfhm1iM",
+   "desconto": 54,
+   "loja": "Supers Vendas",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Pisca Pisca 10m 100 LEDs 8 Funções para Natal Carnaval Festas Decoração 110V/220V Colorido ou Amarelo",
+   "preco": 16.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-muixqmy72qyp4f",
+   "link": "https://s.shopee.com.br/AKdGEkXQvz",
+   "desconto": 52,
+   "loja": "Tudo Bom ",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "Cascata Natal 400/200/100 Lâmpadas LED Com 8 funções ou Fixo Fio Branco Pisca Pisca V8",
+   "preco": 29.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-lo61lzrevl8n6a",
+   "link": "https://s.shopee.com.br/6L77TOmf3L",
+   "desconto": 50,
+   "loja": "HH UTILIDADES",
+   "categoria": "Decoração",
+   "busca": "pisca pisca led natal"
+  },
+  {
+   "nome": "50/30/20/10Pcs Simulação De Natal Ramo De Bagas Vermelhas-Estame De Baga De Azevinho Artificial Enfeites De Guirlanda De Plantas Falsas-Árvore Decoração De Festa Em Casa",
+   "preco": 26.99,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rdxf-lzvr5bkh500yc0",
+   "link": "https://s.shopee.com.br/30qfvWfcBk",
+   "desconto": 82,
+   "loja": "allland.br",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Carrossel Natal Enfeite Pendurável 9cm Árvore Natalina Guirlanda Decoração Lindos",
+   "preco": 11.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820me-mw1tmgikznyb63",
+   "link": "https://s.shopee.com.br/9ph045FbKT",
+   "desconto": 70,
+   "loja": "Krioca ",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Guirlanda de Natal + Fio de Fada Porta Decorada 33cm  Decoração Luxuosa Festa e Casa Natal",
+   "preco": 19.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ly-mwvfmuifx98idc",
+   "link": "https://s.shopee.com.br/2qXFjDgFWl",
+   "desconto": 67,
+   "loja": "Rios Decor",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Enfeite de Porta Guirlanda Árvore de Natal ou Redonda Verde e Nevada Decoração Natalina",
+   "preco": 19.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-mwvfbn0k5ywza2",
+   "link": "https://s.shopee.com.br/1gLIL4kgtc",
+   "desconto": 67,
+   "loja": "Bolsa & Cia",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "10 Pendentes Sortidos Natalinos 12cm Boneco de Neve e Papai Noel Enfeites para Guirlanda e Árvore de Natal",
+   "preco": 27.9,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8257v-msoik2omt2is1c",
+   "link": "https://s.shopee.com.br/9fNZrmGEfQ",
+   "desconto": 64,
+   "loja": "BVG UTILIDADES",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Capa de Porta Natal Decoração de Natal 0,85x2,10m Sublimado em Tecido Enfeite para Porta Natalina",
+   "preco": 18.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m4-muul30vbu6m950",
+   "link": "https://s.shopee.com.br/2VuPKbhWCr",
+   "desconto": 62,
+   "loja": "Criatema",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Guirlanda de Natal em MDF para Porta – Enfeite Natalino Feliz Natal com Presépio Decoração Natal",
+   "preco": 15.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-mtsr4qicwqv64d",
+   "link": "https://s.shopee.com.br/1D4M0r2HS",
+   "desconto": 60,
+   "loja": "MDF.Decor",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Guirlanda Natalina 30Cm De Natal Decorativa Para Porta Com Flores e Laços Vermelhas Douradas Decoração",
+   "preco": 30.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820la-mt5t1i9vad507b",
+   "link": "https://s.shopee.com.br/3qPmv3cRUz",
+   "desconto": 57,
+   "loja": "Assef Design | Home e Decor",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Bola 10cm 12cm 15cm Decoração Natal Arvore Colorida Luxo Sofisticada Guirlanda Casa Escritorio",
+   "preco": 22.8,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-82588-mv1ts8iph8ue47",
+   "link": "https://s.shopee.com.br/3VmwWRdiAx",
+   "desconto": 55,
+   "loja": "Loja Divina Flora",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Cortina de LED Fada Cordão de Luz Janela Estrelas Guirlanda de Natal Alimentada por USB",
+   "preco": 26.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lw-ms0dqfdvrqx3f5",
+   "link": "https://s.shopee.com.br/1LiRwSlxZa",
+   "desconto": 55,
+   "loja": "MUNDIMIX.",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Festão de Natal Verde para Árvore 6m 10m 20m Guirlanda de PVC Decoração Natalina Corrimão Porta Janela",
+   "preco": 11.49,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259k-ms4gpaheg1z636",
+   "link": "https://s.shopee.com.br/1W1s8llKEd",
+   "desconto": 55,
+   "loja": "BVG UTILIDADES",
+   "categoria": "Decoração",
+   "busca": "guirlanda de natal"
+  },
+  {
+   "nome": "Kit 12/24/36/48 Laços Natalinos Vermelho ou Dourado Enfeite para Árvore Guirlanda Decoração de Natal",
+   "preco": 10.92,
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825av-msvri1mxrk7b59",
+   "link": "https://s.shopee.com.br/2Laz8Ii9Xo",
+   "desconto": 48,
+   "loja": "Five Co Utilidades",
    "categoria": "Decoração",
    "busca": "guirlanda de natal"
   },
@@ -782,6 +892,16 @@
    "busca": "bolsa festa feminina"
   },
   {
+   "nome": "Bolsa Tiracolo / Carteira Feminina Com Glitter Para Festa / Banquete / Casamento",
+   "preco": 47.99,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavg4vt4b7y1ed",
+   "link": "https://s.shopee.com.br/4qINBNFIYd",
+   "desconto": 52,
+   "loja": "WJ Bolsa",
+   "categoria": "Acessórios",
+   "busca": "bolsa festa feminina"
+  },
+  {
    "nome": "Bolsa clutch festa Casament bolsa com brilho de fest Carteira Feminina Com Glitter",
    "preco": 49.99,
    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavg4vt4jncp9c",
@@ -812,16 +932,6 @@
    "busca": "bolsa festa feminina"
   },
   {
-   "nome": "Bolsa Clutch Festa Dourada com Brilho e Alça Transversal Elegante para Casamento Festas Y1032",
-   "preco": 66.37,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-7rd55-m7c12ncjpxpya1",
-   "link": "https://s.shopee.com.br/3BA5F1ITHd",
-   "desconto": 49,
-   "loja": "LuxClutch",
-   "categoria": "Acessórios",
-   "busca": "bolsa festa feminina"
-  },
-  {
    "nome": "Bolsa Clutch Feminina com Corrente Removível para Casamento Formatura e Festas Elegantes alta capaci de Festa Formatura",
    "preco": 35.99,
    "foto": "https://cf.shopee.com.br/file/sg-11134201-825av-msr3l26qg3k9a2",
@@ -832,22 +942,22 @@
    "busca": "bolsa festa feminina"
   },
   {
+   "nome": "Bolsa feminina de festa e balada com lantejoulas, modelo mão/transversal",
+   "preco": 49.9,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-motfe1fg84cj6e",
+   "link": "https://s.shopee.com.br/4LM6aSHCZY",
+   "desconto": 48,
+   "loja": "Estúdio KK",
+   "categoria": "Acessórios",
+   "busca": "bolsa festa feminina"
+  },
+  {
    "nome": "Bolsa Clutch Feminina de Mão e Ombro Alça Rígida Corrente Removível Festa Casamento Formatura Dourada Preta Nude Branca",
    "preco": 39.9,
    "foto": "https://cf.shopee.com.br/file/br-11134207-820lj-msxfvidqahaf64",
    "link": "https://s.shopee.com.br/1gLHSGOBJw",
    "desconto": 47,
    "loja": "ALICE BORBA",
-   "categoria": "Acessórios",
-   "busca": "bolsa festa feminina"
-  },
-  {
-   "nome": "Clutch Festa Luna Bolsa Feminina com Corrente Dourada para Casamento e Formatura",
-   "preco": 37.9,
-   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259x-mx7p60ycts7tb0",
-   "link": "https://s.shopee.com.br/1qeheZNXyz",
-   "desconto": 46,
-   "loja": "Natália Santos Handbags",
    "categoria": "Acessórios",
    "busca": "bolsa festa feminina"
   },
@@ -878,16 +988,6 @@
    "link": "https://s.shopee.com.br/9pgzgixLN0",
    "desconto": 67,
    "loja": "B&A FOLHEADOS",
-   "categoria": "Acessórios",
-   "busca": "brinco feminino"
-  },
-  {
-   "nome": "Conjunto Feminino em Liga de Cobre Dourada com Colar e Brincos de Argola com Zircônias, Acessório Elegante para Festa, P",
-   "preco": 25.9,
-   "foto": "https://cf.shopee.com.br/file/br-11134207-820lm-mvloee0nh2wz15",
-   "link": "https://s.shopee.com.br/6q3QKWScNu",
-   "desconto": 63,
-   "loja": "XL BIJIU",
    "categoria": "Acessórios",
    "busca": "brinco feminino"
   },
@@ -968,6 +1068,16 @@
    "link": "https://s.shopee.com.br/8fV2Ia1mjZ",
    "desconto": 49,
    "loja": "G SILVER",
+   "categoria": "Acessórios",
+   "busca": "brinco feminino"
+  },
+  {
+   "nome": "Brinco De Cereja Pingente em Formato Bijuteria Fruta para feminina Vermelho",
+   "preco": 11.0,
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9hpj202chdu5c",
+   "link": "https://s.shopee.com.br/2VuOxFPGFH",
+   "desconto": 45,
+   "loja": "Six26",
    "categoria": "Acessórios",
    "busca": "brinco feminino"
   }
